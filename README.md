@@ -2,6 +2,8 @@
 
 Car Designer Studio is an editor tool for Unity 6.7+ (URP) that generates procedural vehicles. Hit **Randomize**, tweak sizes, colors, styles and extras, then drop the vehicle into the scene or save it as a prefab. Every vehicle can be driven in play mode straight away.
 
+<img width="1527" height="1042" alt="image" src="https://github.com/user-attachments/assets/03760a10-39de-47d3-8dc3-84b06a72c10b" />
+
 ## Vehicle types
 
 | Group | Types (styles) |
@@ -19,9 +21,11 @@ Car Designer Studio is an editor tool for Unity 6.7+ (URP) that generates proced
 
 ## Install
 
-* **Package Manager → + → Install package from disk...** and pick `package.json`, or
-* copy the `com.unitycoder.carstudio` folder into your project's `Packages/` folder, or
-* push it to a git repo and use **Install package from git URL**.
+Install as GIT Package in UnityPackageManager
+
+```
+https://github.com/unitycoder/com.unitycoder.carstudio.git?path=/Packages/com.unitycoder.carstudio
+```
 
 It uses the URP Lit shader (and falls back to Standard). The Input System package is optional: when it is installed and active it is used automatically, otherwise the legacy Input Manager is used.
 
