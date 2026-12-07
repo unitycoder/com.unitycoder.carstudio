@@ -1,0 +1,17 @@
+{
+  "name": "com.unitycoder.carstudio",
+  "version": "1.1.0",
+  "displayName": "Car Studio",
+  "description": "Car Designer Studio: generate procedural vehicles in the editor (cars, SUVs, pickups, vans, trucks, buggies, karts, tuk-tuks, bicycles, tricycles, mopeds, motorcycles, tanks, tractors) with a randomize button, low poly option, adjustable sizes, colors, styles and extras. Includes WheelCollider driving scripts (incl. tank skid steering and turret), procedural audio, chase camera, lights, HUD and a simple AI waypoint driver.",
+  "unity": "6000.7",
+  "keywords": [ "vehicle", "car", "procedural", "generator", "editor", "urp", "bike", "motorcycle", "tank", "tractor", "lowpoly", "audio" ],
+  "author": {
+    "name": "unitycoder",
+    "url": "https://github.com/unitycoder"
+  },
+  "dependencies": {
+    "com.unity.modules.physics": "1.0.0",
+    "com.unity.modules.vehicles": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  }
+}
